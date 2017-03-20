@@ -18,6 +18,7 @@ SQL 처럼 사용
 $ bin/elasticsearch-plugin install https://github.com/NLPchina/elasticsearch-sql/releases/download/2.1.0/elasticsearch-sql-2.1.0.zip 
 
 ## 특징
+### 관계형 DB 와 ElasticSearch 용어 비교
 |관계형 데이터베이스|elasticsearch|
 |---|---|
 |Database|Index|
@@ -27,4 +28,5 @@ $ bin/elasticsearch-plugin install https://github.com/NLPchina/elasticsearch-sql
 |Schema|Mapping|
 |Index|Everything is indexed|
 |SQL|Query DSL|
+
 
