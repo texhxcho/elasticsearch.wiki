@@ -1,6 +1,11 @@
 Welcome to the elasticsearch wiki!
 
-## 설치
+# ElasticSearch 란?
+- Shay Banon 이 Lucene 을 바탕으로 개발한 분산 검색 엔진임
+- 시스템 검색 기능 필요시 적극 권장
+- 검색 대상 용량 증가시 대응 수월
+
+### 설치
 - 사전조건 : Jdk 1.8 사용
 ~~~~
 export JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk1.8.0_121.jdk/Contents/Home/
@@ -13,6 +18,18 @@ curl -O https://artifacts.elastic.co/downloads/elasticsearch/elasticsearch-5.1.2
 ### 실행
 ~~~~
 $ bin/elasticsearch
+~~~~
+- Cluster Health
+~~~~
+GET /_cat/health?v
+~~~~
+- Node 확인
+~~~~
+GET /_cat/nodes?v
+~~~~
+- 인덱스 확인
+~~~~
+GET /_cat/indices?v
 ~~~~
 
 ### 플러그인
@@ -53,5 +70,6 @@ node node-server.js
 |Schema|Mapping|
 |Index|Everything is indexed|
 |SQL|Query DSL|
+
 
 
