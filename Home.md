@@ -1,14 +1,13 @@
 Welcome to the elasticsearch wiki!
 
 ## 설치
-~~~~
-curl -O https://artifacts.elastic.co/downloads/elasticsearch/elasticsearch-5.2.2.zip
-curl -O https://artifacts.elastic.co/downloads/elasticsearch/elasticsearch-5.1.2.zip
-~~~~
-
-- Jdk 1.8 사용
+- 사전조건 : Jdk 1.8 사용
 ~~~~
 export JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk1.8.0_121.jdk/Contents/Home/
+~~~~
+- 최신 버전은 5.2.2 인데 plugin 을 고려했을 때 5.1.2 를 설치한다.
+~~~~
+curl -O https://artifacts.elastic.co/downloads/elasticsearch/elasticsearch-5.1.2.zip
 ~~~~
 
 ### 실행
