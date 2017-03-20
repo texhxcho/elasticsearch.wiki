@@ -1,18 +1,27 @@
 Welcome to the elasticsearch wiki!
 
 ## 설치
+~~~~
 curl -O https://artifacts.elastic.co/downloads/elasticsearch/elasticsearch-5.2.2.zip
 curl -O https://artifacts.elastic.co/downloads/elasticsearch/elasticsearch-5.1.2.zip
+~~~~
 
+- Jdk 1.8 사용
+~~~~
 export JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk1.8.0_121.jdk/Contents/Home/
+~~~~
 
 ### 실행
+~~~~
 $ bin/elasticsearch
+~~~~
 
 ### 플러그인 설치
+~~~~
 $ bin/elasticsearch-plugin install analysis-icu
+~~~~
 
-### API Extension Plugins
+- API Extension Plugins 사이트 참조
 https://www.elastic.co/guide/en/elasticsearch/plugins/current/api.html
 
 ### SQL Plugin
