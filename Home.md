@@ -71,5 +71,42 @@ node node-server.js
 |Index|Everything is indexed|
 |SQL|Query DSL|
 
+### JSON 기반
+- 스키마 없는 저장소
+- NoSQL 과 유사
 
+### 분산저장소
+- 인덱스는 각가의 샤드마다 구성되며 샤드는 0개 이상의 복제본을 가진다
+- 클러스터 가동시 하나의 노드가 메타데이터를 관리하는 마스터 노드로 선출된다
+- 기본적으로 멀티캐스트로 자동 클러스터링 되며, 유니캐스트로 마스터 노드에 주소를 명시해주는 것을 권장함
+
+### 주요 설정
+~~~~
+# 클러스터를 식별하기 위한 이름이므로 유일성과 의미를 가진 이름을 사용하자
+cluster.name: es-cluster
+
+# 노드 이름은 자동으로 생성되지만 호스트명과 같이 클러스터 내에서 식별 가능한 이름을 활용하는 것이 좋다.
+node.name: "es-node1"
+
+# 기본값은 아래 두 값이 모두 true다. node.master는 노드가 마스터가 될 수 있지에 대한 설정이고, node.data는 데이터를 저장하는 노드인지에 대한 설정이다. 보통은 두 값을 true로 설정하면 되고, 클러스터의 규모가 큰 경우에는 3가지 종류의 노드를 구성하기 위해 이 값을 노드별로 조정해 설정한다. 자세한 사항은 토폴로지(topology) 설정에서 다시 설명하겠다.
+node.master: true  
+node.data: true
+
+# 샤드와 리플리카 수를 변경하는 설정이다. 아래 값은 기본값이다. 
+index.number_of_shards: 5  
+index.number_of_replicas: 1
+
+#JVM의 스왑을 방지하려면 아래 설정 값을 true로 한다.
+bootstrap.mlockall: true
+
+# 클러스터 내의 각 노드의 상태 체크를 위한 타임아웃 값으로, 너무 작게 하면 노드가 클러스터에서 자주 이탈하는 문제가 발생할 수 있어 적절한 값을 설정한다. 기본값은 3초다.
+discovery.zen.ping.timeout: 10s
+
+# 기본값은 멀티캐스트를 사용하지만, 실환경에서는 다른 클러스터와 노드가 섞이는 위험이 발생할 수 있으므로 유니캐스트를 사용하고 두 번째 설정 값에 마스터가 될 수 있는 서버들의 목록을 나열하는 것이 좋다.
+discovery.zen.ping.multicast.enabled: false  
+discovery.zen.ping.unicast.hosts: ["host1", "host2:port", "host3[portX-portY]"]  
+~~~~
+
+참고 : http://d2.naver.com/helloworld/273788  http://brownbears.tistory.com/66  http://bakyeono.net/post/2016-06-03-start-elasticsearch.html
+은전한잎 형태소: http://eunjeon.blogspot.kr/
 
