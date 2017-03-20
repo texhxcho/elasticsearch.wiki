@@ -107,6 +107,6 @@ discovery.zen.ping.multicast.enabled: false
 discovery.zen.ping.unicast.hosts: ["host1", "host2:port", "host3[portX-portY]"]  
 ~~~~
 
-참고 : https://www.elastic.co/kr/downloads/elasticsearch  https://www.elastic.co/guide/en/elasticsearch/reference/5.1/zip-targz.html  http://d2.naver.com/helloworld/273788  http://brownbears.tistory.com/66  http://bakyeono.net/post/2016-06-03-start-elasticsearch.html  
+참고 : https://www.elastic.co/kr/downloads/elasticsearch  https://www.elastic.co/guide/en/elasticsearch/reference/5.1/zip-targz.html  http://d2.naver.com/helloworld/273788  http://brownbears.tistory.com/66  http://bakyeono.net/post/2016-06-03-start-elasticsearch.html  https://www.slideshare.net/JunyiSong1/elasticsearch-45936425  
 은전한잎 형태소: http://eunjeon.blogspot.kr/
 
