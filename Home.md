@@ -2,6 +2,7 @@ Welcome to the elasticsearch wiki!
 
 ## 설치
 curl -O https://artifacts.elastic.co/downloads/elasticsearch/elasticsearch-5.2.2.zip
+curl -O https://artifacts.elastic.co/downloads/elasticsearch/elasticsearch-5.1.2.zip
 
 export JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk1.8.0_121.jdk/Contents/Home/
 
@@ -11,7 +12,18 @@ $ bin/elasticsearch
 ### 플러그인 설치
 $ bin/elasticsearch-plugin install analysis-icu
 
-모니터링
+### API Extension Plugins
+https://www.elastic.co/guide/en/elasticsearch/plugins/current/api.html
+
+### SQL Plugin
+- https://github.com/NLPchina/elasticsearch-sql/  
+- 주의사항 : 버전에 맞게 다운로드 해야 함
+- 
+~~~~
+bin/elasticsearch-plugin install https://github.com/NLPchina/elasticsearch-sql/releases/download/5.1.2.0/elasticsearch-sql-5.1.2.0.zip
+~~~~
+
+모니터링 플러그인 - 버전 않맞아서 않됨  
 $ bin/elasticsearch-plugin install https://github.com/royrusso/elasticsearch-HQ/zipball/master
 
 SQL 처럼 사용
